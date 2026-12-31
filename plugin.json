@@ -1,0 +1,25 @@
+{
+  "api": 1,
+  "id": "mardo.agent-review",
+  "name": "Agent Review",
+  "description": "Compare revisions with a saved baseline, annotate passages, and copy a structured review prompt for a coding agent.",
+  "version": "0.9.0",
+  "minMardo": "1.2.9",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown", "*.mdx", "*.txt"],
+  "permissions": ["clipboard", "files"],
+  "commands": [
+    {"id": "baseline", "title": "Mark Snapshot as Baseline"},
+    {"id": "next", "title": "Step Next Change"},
+    {"id": "prev", "title": "Step Previous Change"},
+    {"id": "annotate", "title": "Add Review Annotation"},
+    {"id": "patch", "title": "Review Unified Diff from Clipboard"},
+    {"id": "accept-change", "title": "Accept Selected Change into Review Baseline"},
+    {"id": "next-note", "title": "Next Unresolved Annotation"},
+    {"id": "verify", "title": "Check Local References and Quoted Claims"},
+    {"id": "copy-markdown", "title": "Copy Agent Feedback Packet with Diff as Markdown"},
+    {"id": "copy-json", "title": "Copy Agent Feedback Packet as JSON"},
+    {"id": "copy", "title": "Copy Structured Review Prompt"}
+  ]
+}
